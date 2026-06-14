@@ -29,3 +29,4 @@ I have a strong focus on continuous improvement. I actively develop my expertise
 - **[ScaleTail](https://github.com/2Tiny2Scale/ScaleTail)**: Secure Docker configurations for Tailscale integration.
 - **[hash-cracker](https://github.com/crypt0rr/hash-cracker)**: A lightweight tool for efficiently cracking hashes.  
 - **[Knowledge Base (kb)](https://github.com/crypt0rr/kb)**: A markdown-powered knowledge base with all sorts of tools.
+- **[ClearPass](https://github.com/crypt0rr/ClearPass)**: A website providing a client-side password generator.
